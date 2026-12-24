@@ -11,9 +11,9 @@
 -- ------------------------- 配置区（以后改路径只改这里） -------------------------
 -- 说明：CSV/读取路径支持变量；但 COPY TO 的导出路径 DuckDB 只接受字面量，
 --       所以导出文件名写在文件末尾的 COPY 语句里（'结果.xlsx'，相对本目录）。
-SET VARIABLE f_dw   = 'C:/Users/ssaad/Desktop/workfile/search pingtaifang/data/dongwang.csv';
-SET VARIABLE f_qh   = 'C:/Users/ssaad/Desktop/workfile/search pingtaifang/data/qianhe.csv';
-SET VARIABLE f_tusn = 'C:/Users/ssaad/Desktop/workfile/search pingtaifang/search.xlsx';
+SET VARIABLE f_dw   = 'data/dongwang.csv';
+SET VARIABLE f_qh   = 'data/qianhe.csv';
+SET VARIABLE f_tusn = 'search.xlsx';
 
 -- CSV 编码：run.bat 会自动探测后通过环境变量传入；未传时默认 utf-8
 SET VARIABLE enc_dw = coalesce(getvariable('csv_enc_dw'), 'utf-8');
