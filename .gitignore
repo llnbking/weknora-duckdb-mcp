@@ -1,0 +1,41 @@
+# ---------- 数据与大文件（不入库） ----------
+# DuckDB 数据库（可由 data/*.csv 用 rebuild_big.bat 重建）
+match.duckdb
+*.duckdb.wal
+*.duckdb.tmp/
+
+# 大表原始数据与业务表格
+/data/*.csv
+/data/*.xlsx
+/tables/*.csv
+/tables/*.xlsx
+
+# 输入 / 输出表格
+/search.xlsx
+/tusn.xlsx
+/结果.xlsx
+/重复序列号.xlsx
+/mcp_server/inbox/*
+!/mcp_server/inbox/.gitkeep
+/mcp_server/output/*
+!/mcp_server/output/.gitkeep
+
+# ---------- MCP 运行产物 ----------
+mcp_server/.venv/
+mcp_server/bin/*.exe
+mcp_server/__pycache__/
+*.log
+mcp_server/token.txt
+mcp_server/ngrok_domain.txt
+
+# ---------- 临时 / 系统 / 编辑器 ----------
+nul
+*.tmp
+*.bak
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ---------- 本地 AI / 工作区状态 ----------
+.workbuddy/
